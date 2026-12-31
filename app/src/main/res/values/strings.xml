@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">Lumen</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_review">Repaso</string>
+    <string name="nav_feynman">Feynman</string>
+    <string name="nav_create">Crear</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Buenos días</string>
+    <string name="home_greeting_afternoon">Buenas tardes</string>
+    <string name="home_greeting_evening">Buenas noches</string>
+    <string name="home_subtitle">Tu espacio de estudio personal</string>
+    <string name="home_pending_title">Pendientes de hoy</string>
+    <string name="home_pending_all_done">Todo al día por hoy</string>
+    <string name="home_pending_subtitle">Listas para repasar con repetición espaciada</string>
+    <string name="home_start_review">Empezar repaso</string>
+    <string name="home_decks_title">Mis mazos</string>
+    <string name="home_boxes_title">Tus cajas</string>
+    <string name="box_daily">Diario</string>
+    <string name="box_three_days">3 días</string>
+    <string name="box_weekly">Semanal</string>
+    <string name="box_label_1">Caja 1 · Diario</string>
+    <string name="box_label_2">Caja 2 · Cada 3 días</string>
+    <string name="box_label_3">Caja 3 · Semanal</string>
+    <string name="backup_title">Copia local</string>
+    <string name="backup_export">Exportar JSON</string>
+    <string name="backup_import">Importar JSON</string>
+
+    <!-- Review -->
+    <string name="review_title">Repaso</string>
+    <string name="review_tap_to_flip">Toca la tarjeta para ver la respuesta</string>
+    <string name="review_question_label">PREGUNTA</string>
+    <string name="review_answer_label">RESPUESTA</string>
+    <string name="review_knew_it">La sabía</string>
+    <string name="review_didnt_know">No la sabía</string>
+    <string name="review_show_answer">Mostrar respuesta</string>
+    <string name="review_done_title">Sesión completada</string>
+    <string name="review_done_subtitle">Repasaste todas las tarjetas pendientes de este mazo.</string>
+    <string name="review_practice_all">Repasar todas igual</string>
+    <string name="review_back_home">Volver al inicio</string>
+    <string name="review_all_decks">Todos</string>
+    <string name="review_empty_title">Sin tarjetas aún</string>
+    <string name="review_empty_subtitle">Crea tu primera tarjeta en la pestaña Crear para empezar.</string>
+
+    <!-- Feynman -->
+    <string name="feynman_title">Técnica Feynman</string>
+    <string name="feynman_subtitle">Explica un tema con palabras simples y detecta qué te falta.</string>
+    <string name="feynman_choose_topic">Elige un tema</string>
+    <string name="feynman_explain_label">Tu explicación sencilla</string>
+    <string name="feynman_explain_hint">Imagina que se lo explicas a alguien que nunca escuchó sobre el tema…</string>
+    <string name="feynman_compare_cta">Comparar con puntos clave</string>
+    <string name="feynman_compare_title">Revisión de puntos clave</string>
+    <string name="feynman_compare_hint">Marca los puntos que lograste explicar bien. Los que queden sin marcar se convertirán en flashcards.</string>
+    <string name="feynman_your_explanation">Tu explicación</string>
+    <string name="feynman_convert_missing">Crear flashcards de los faltantes</string>
+    <string name="feynman_all_covered">¡Dominaste todos los puntos clave!</string>
+    <string name="feynman_try_another">Elegir otro tema</string>
+    <string name="feynman_empty_title">Aún no hay temas</string>
+    <string name="feynman_empty_subtitle">Añade un tema con sus puntos clave en la pestaña Crear.</string>
+
+    <!-- Create -->
+    <string name="create_title">Crear</string>
+    <string name="create_subtitle">Añade mazos, tarjetas y temas Feynman a tu biblioteca local.</string>
+    <string name="create_tab_card">Tarjeta</string>
+    <string name="create_tab_deck">Mazo</string>
+    <string name="create_tab_topic">Tema</string>
+    <string name="create_deck_name">Nombre del mazo</string>
+    <string name="create_deck_name_hint">Ej. Biología celular</string>
+    <string name="create_deck_desc">Descripción breve (opcional)</string>
+    <string name="create_deck_desc_hint">¿Qué vas a dominar en este mazo?</string>
+    <string name="create_deck_cta">Guardar mazo</string>
+    <string name="create_card_deck">Selecciona un mazo</string>
+    <string name="create_card_front">Pregunta (frente)</string>
+    <string name="create_card_front_hint">¿Qué concepto quieres recordar?</string>
+    <string name="create_card_back">Respuesta (reverso)</string>
+    <string name="create_card_back_hint">Escribe una respuesta clara y concisa</string>
+    <string name="create_card_cta">Añadir tarjeta</string>
+    <string name="create_topic_title">Título del tema</string>
+    <string name="create_topic_title_hint">Ej. Fotosíntesis</string>
+    <string name="create_topic_deck">Mazo destino (para flashcards)</string>
+    <string name="create_topic_points">Puntos clave (uno por línea)</string>
+    <string name="create_topic_points_hint">La luz impulsa la reacción\nEl agua aporta electrones\nSe libera oxígeno</string>
+    <string name="create_topic_cta">Guardar tema</string>
+
+    <!-- Backup Dialog / Messages -->
+    <string name="backup_dialog_title">Copia de seguridad local</string>
+    <string name="backup_dialog_desc">Tus datos viven solo en este dispositivo. Exporta un archivo JSON para respaldarlos o importa uno previo.</string>
+    <string name="close">Cerrar</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+</resources>

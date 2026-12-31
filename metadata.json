@@ -1,0 +1,6 @@
+{
+  "name": "Lumen",
+  "description": "App personal de estudio con tarjetas de repetición espaciada, técnica Feynman y respaldo local en JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
