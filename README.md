@@ -1,40 +1,22 @@
-# Lumen
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-App Android de estudio personal que combina **flashcards con repetición espaciada** y el **método Feynman**. Funciona sin internet.
+# Run and deploy your AI Studio app
 
-## Capturas
+This contains everything you need to run your app locally.
 
-| Inicio | Repaso | Feynman |
-|:---:|:---:|:---:|
-| <img src="capturas/inicio.jpg" width="240" alt="Pantalla de inicio"> | <img src="capturas/repaso.jpg" width="240" alt="Pantalla de repaso"> | <img src="capturas/feynman.jpg" width="240" alt="Técnica Feynman"> |
+View your app in AI Studio: https://ai.studio/apps/4d443432-7552-4d09-8c5c-ced70aceafcc
 
-## Funciones
+## Run Locally
 
-- **Repaso:** tarjetas en 3 cajas (diaria, cada 3 días y semanal), con botones o gestos de deslizar y opción de deshacer.
-- **Feynman:** explicas un tema con tus palabras, lo comparas con tus puntos clave y lo que faltó se convierte en flashcard.
-- **Organización:** mazos, materias y períodos académicos, con archivo.
-- **Progreso:** historial de repasos y estadísticas.
-- **Importación rápida:** pega líneas como `Pregunta | Respuesta`.
-- **Respaldo:** exporta e importa tus datos en JSON.
+**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
 
-La app no corrige tus explicaciones: la autoevaluación la haces tú.
 
-## Tecnologías
-
-- Kotlin y Jetpack Compose
-- Room (base de datos local)
-- Arquitectura MVVM
-
-## Cómo ejecutarla
-
-1. Clona el repositorio.
-2. Ábrelo en Android Studio y espera a que Gradle sincronice.
-3. Conecta un teléfono Android con depuración USB, o usa un emulador, y pulsa **Run**.
-
-## Privacidad
-
-Los datos de estudio se guardan en el dispositivo. La app no usa servicios en la nube ni inicio de sesión.
-
-## Sobre el proyecto
-
-Proyecto personal creado con ayuda de IA en Google AI Studio. Definí las funciones y el diseño, y probé y pedí las correcciones.
+1. Open Android Studio
+2. Select **Open** and choose the directory containing this project
+3. Allow Android Studio to fix any incompatibilities as it imports the project.
+4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
+5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
+6. Run the app on an emulator or physical device
+7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.

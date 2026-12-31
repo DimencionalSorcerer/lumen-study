@@ -29,6 +29,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.ArrowForward
+import androidx.compose.material.icons.automirrored.outlined.HelpOutline
 import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.Archive
 import androidx.compose.material.icons.outlined.CalendarMonth
@@ -112,6 +113,7 @@ fun HomeScreen(
     onOpenStats: () -> Unit,
     onOpenPeriodsManager: () -> Unit,
     onOpenArchive: () -> Unit,
+    onOpenTutorial: () -> Unit,
     onOpenSubjectDetail: (Long) -> Unit,
     onOpenCreate: () -> Unit,
     modifier: Modifier = Modifier
@@ -211,6 +213,28 @@ fun HomeScreen(
                                     onOpenArchive()
                                 },
                                 modifier = Modifier.testTag("home_open_archive_button")
+                            )
+                            DropdownMenuItem(
+                                text = {
+                                    Text(
+                                        text = "Tutorial",
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = TextPrimary
+                                    )
+                                },
+                                leadingIcon = {
+                                    Icon(
+                                        imageVector = Icons.AutoMirrored.Outlined.HelpOutline,
+                                        contentDescription = null,
+                                        tint = AccentCyan,
+                                        modifier = Modifier.size(20.dp)
+                                    )
+                                },
+                                onClick = {
+                                    showHeaderMenu = false
+                                    onOpenTutorial()
+                                },
+                                modifier = Modifier.testTag("home_open_tutorial_button")
                             )
                         }
                     }

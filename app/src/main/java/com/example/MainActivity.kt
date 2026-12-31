@@ -96,6 +96,7 @@ import com.example.ui.components.MidnightAtmosphereBackground
 import com.example.ui.components.PeriodSwitchConfirmDialog
 import com.example.ui.components.SubjectEditorDialog
 import com.example.ui.components.SubjectsDialog
+import com.example.ui.components.TutorialDialog
 import com.example.ui.screens.AcademicArchiveScreen
 import com.example.ui.screens.AcademicPeriodsScreen
 import com.example.ui.screens.CreateMode
@@ -156,9 +157,11 @@ private fun LumenApp(viewModel: StudyViewModel) {
     val statsState by viewModel.statsState.collectAsStateWithLifecycle()
     val activeTopicExplanationLogs by viewModel.activeTopicExplanationLogs.collectAsStateWithLifecycle()
     val context = LocalContext.current
+    val backupPrefs = remember(context) { BackupPrefs(context) }
     val density = LocalDensity.current
     val scope = rememberCoroutineScope()
     var createInitialMode by rememberSaveable { mutableStateOf(CreateMode.CARD) }
+    var showTutorialDialog by rememberSaveable { mutableStateOf(!backupPrefs.hasSeenTutorial()) }
 
     // Knowledge Explorer / Editor dialogs (saveable primitives only; entities resolved from uiState)
     var cardDetailId by rememberSaveable { mutableStateOf<Long?>(null) }
@@ -486,6 +489,7 @@ private fun LumenApp(viewModel: StudyViewModel) {
                                 onOpenStats = { viewModel.openStats() },
                                 onOpenPeriodsManager = { viewModel.openPeriodsManager() },
                                 onOpenArchive = { viewModel.openArchive() },
+                                onOpenTutorial = { showTutorialDialog = true },
                                 onOpenSubjectDetail = { sid -> viewModel.openSubjectDetail(sid) },
                                 onOpenCreate = {
                                     createInitialMode = CreateMode.DECK
@@ -985,6 +989,15 @@ private fun LumenApp(viewModel: StudyViewModel) {
             onDismiss = {
                 connectionModalModeName = null
                 connectionModalSubjectId = null
+            }
+        )
+    }
+
+    if (showTutorialDialog) {
+        TutorialDialog(
+            onFinish = {
+                backupPrefs.markTutorialSeen()
+                showTutorialDialog = false
             }
         )
     }
